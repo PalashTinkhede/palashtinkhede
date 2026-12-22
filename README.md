@@ -1,8 +1,9 @@
+
 # Hey, I'm Palash Tinkhede 👋
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&width=700&lines=Software+Development+Engineer+%40+RPTN;Backend+%26+Platform+Engineering;Cloud-Native+Systems+%26+Azure;Distributed+Systems+%26+System+Design;Full-Stack+%26+AI+Integration](https://readme-typing-svg.demolab.com?font=Fira+Code\&pause=1000\&color=36BCF7\&width=700\&lines=Software+Development+Engineer+%40+RPTN;Backend+%26+Platform+Engineering;Cloud-Native+Systems+%26+Azure;Distributed+Systems+%26+System+Design;Full-Stack+%26+AI+Integration)" alt="Typing SVG" />
-\</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&width=750&lines=Software+Development+Engineer+%40+RPTN;Backend+%26+Platform+Engineering;Cloud+Deployment+%26+DevOps;Generative+AI+%26+LLM+Integration;Distributed+Systems+%26+System+Design" alt="Typing SVG" />
+</p>
 
 ---
 
@@ -10,15 +11,16 @@
 
 I'm a **Software Development Engineer (SDE1) at RedPhantom Tech Novelty (RPTN)** and a **B.Tech Computer Science graduate from IIIT Nagpur (2026)**.
 
-I enjoy engineering scalable backend systems, building cloud-native applications, and solving problems involving distributed systems, infrastructure, and system design. My experience spans backend development, Azure-based deployments, database architecture, containerization, and full-stack application development.
+I specialize in building scalable backend applications, designing cloud-native architectures, and deploying containerized services. I'm also exploring **Generative AI, LLM-powered applications, RAG pipelines, and AI model deployment**, with an interest in integrating intelligent capabilities into real-world software systems.
 
 - 💼 **Currently:** Software Development Engineer (SDE1) at **RPTN**.
 - 🎓 **Education:** B.Tech in Computer Science, **IIIT Nagpur (2026)**.
 - 🚀 **Previously:** Project Trainee at **Zoho Corporation**, working on edge computing and distributed infrastructure.
-- ☁️ **Cloud & Deployment:** Azure Container Apps, Azure Static Web Apps, PostgreSQL, Docker, Kubernetes, and CI/CD.
-- 🧠 **Core Interests:** Backend Engineering • Distributed Systems • Platform Engineering • System Design • AI Integration.
-- ⚡ **Engineering Impact:** Contributed to infrastructure optimizations that reduced RAM usage by \~20% and MTTR by \~30%.
-- 🌐 **Portfolio:** [Visit my portfolio →](https://portfolio-eta-two-33.vercel.app/)
+- ☁️ **Cloud & Deployment:** Microsoft Azure, Azure Container Apps, Static Web Apps, Docker, Kubernetes, CI/CD.
+- 🤖 **Generative AI:** LLM Integration, RAG, Prompt Engineering, QLoRA, AI-powered applications.
+- ⚙️ **Backend Engineering:** Node.js, NestJS, Fastify, REST APIs, PostgreSQL, MongoDB.
+- 🧠 **Core Interests:** Backend Engineering • Platform Engineering • Cloud Architecture • Distributed Systems • Applied AI.
+- 🌐 **Portfolio:** <a href="https://portfolio-eta-two-33.vercel.app/">Visit my portfolio →</a>
 
 ---
 
@@ -26,47 +28,61 @@ I enjoy engineering scalable backend systems, building cloud-native applications
 
 **Languages & Backend**
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=cpp,js,ts,nodejs,express,nestjs,python](https://skillicons.dev/icons?i=cpp,js,ts,nodejs,express,nestjs,python)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cpp,js,ts,python,nodejs,express,nestjs,fastapi" alt="Languages and Backend Technologies" />
+</p>
 
 **Frontend & Databases**
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,redux,html,css,tailwind,mongodb,postgres,mysql,prisma](https://skillicons.dev/icons?i=react,redux,html,css,tailwind,mongodb,postgres,mysql,prisma)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,redux,html,css,tailwind,mongodb,postgres,mysql,prisma" alt="Frontend and Database Technologies" />
+</p>
 
-**Cloud, DevOps & Infrastructure**
+**Cloud, Deployment & DevOps**
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=azure,docker,kubernetes,linux,githubactions,git,github,postman](https://skillicons.dev/icons?i=azure,docker,kubernetes,linux,githubactions,git,github,postman)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=azure,docker,kubernetes,linux,githubactions,vercel,git,github" alt="Cloud Deployment and DevOps Technologies" />
+</p>
+
+**Generative AI & Machine Learning**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,huggingface" alt="AI and Machine Learning Technologies" />
+</p>
+
+- LLM Integration & API-based AI applications
+- Retrieval-Augmented Generation (RAG)
+- Vector Embeddings & Semantic Search
+- Prompt Engineering & Structured LLM Outputs
+- QLoRA / LoRA Fine-Tuning
+- AI Inference Services & Model Deployment
 
 ---
 
 ## 📊 My GitHub Analytics
 
-\<p align="center">
-&#x20; \<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=PalashTinkhede&show_icons=true&theme=radical&count_private=true&include_all_commits=true&cache_seconds=86400](https://github-readme-stats.vercel.app/api?username=PalashTinkhede\&show_icons=true\&theme=radical\&count_private=true\&include_all_commits=true\&cache_seconds=86400)" />
-&#x20; \<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=PalashTinkhede&layout=compact&theme=radical&hide=html,css&cache_seconds=86400](https://github-readme-stats.vercel.app/api/top-langs/?username=PalashTinkhede\&layout=compact\&theme=radical\&hide=html,css\&cache_seconds=86400)" />
-\</p>
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=PalashTinkhede&show_icons=true&theme=radical&include_all_commits=true" alt="GitHub Stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PalashTinkhede&layout=compact&theme=radical&hide=html,css" alt="Most Used Languages" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=PalashTinkhede&theme=radical](https://streak-stats.demolab.com?user=PalashTinkhede\&theme=radical)" />
-\</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=PalashTinkhede&theme=radical" alt="GitHub Streak Stats" />
+</p>
 
 ---
 
-## 💼 Experience & Projects
+## 💼 Professional Experience
 
 ### 💻 Software Development Engineer (SDE1) — RPTN
 
-**Backend Engineering | Cloud Deployment | Platform Development**
+**Backend Engineering | Cloud Architecture | Deployment**
 
-- Working on backend systems and cloud-native application architecture using **NestJS, Fastify, PostgreSQL, and Prisma**.
-- Contributed to deploying containerized applications on **Microsoft Azure**, using Azure Container Apps and Static Web Apps.
-- Worked on database architecture and PostgreSQL migration to improve query reliability and application performance.
-- Implemented backend authorization, role-based access control (RBAC), and multi-tenant isolation mechanisms.
+- Developing backend systems and cloud-native application architecture using **NestJS, Fastify, PostgreSQL, and Prisma**.
+- Contributing to containerized application deployments on **Microsoft Azure**, using Azure Container Apps and Static Web Apps.
+- Working on database architecture and PostgreSQL migration to improve query reliability and application performance.
+- Implementing backend authorization, role-based access control (RBAC), and multi-tenant isolation mechanisms.
+- Working with deployment architecture, application configuration, and cloud infrastructure.
 
 ### ☁️ Project Trainee — Zoho Corporation
 
@@ -80,9 +96,11 @@ I enjoy engineering scalable backend systems, building cloud-native applications
 
 ---
 
+## 🚀 Featured Projects
+
 ### ⚙️ EdgeMatrix — Distributed Edge Computing Platform
 
-**Tech:** Docker • Kubernetes • Linux • Shell Scripting
+**Docker • Kubernetes • Linux • Shell Scripting**
 
 - Designed and developed a multi-node edge computing platform focused on workload orchestration, resource management, and fault tolerance.
 - Explored node scheduling, workload distribution, and failure-handling mechanisms.
@@ -90,28 +108,87 @@ I enjoy engineering scalable backend systems, building cloud-native applications
 
 ### 🛒 ShopVault — Full-Stack E-Commerce Platform
 
-**Tech:** React.js • Node.js • Express.js • MongoDB • JWT • Razorpay
+**React.js • Node.js • Express.js • MongoDB • JWT • Razorpay**
 
 - Developed a full-stack e-commerce application with authentication, product management, order processing, and payment integration.
 - Built REST APIs with JWT authentication, structured error handling, and optimized database operations.
-- Integrated services including Razorpay and Shiprocket for payment and order workflows.
+- Integrated Razorpay and Shiprocket for payment and order workflows.
 - Improved API response performance by approximately **20–30%** through backend optimizations.
 
 ### 💬 Dialogix — Real-Time Messaging Platform
 
-**Tech:** React.js • Node.js • Express.js • MongoDB • Socket.io • Redux
+**React.js • Node.js • Express.js • MongoDB • Socket.io • Redux**
 
 - Built a real-time messaging application with WebSocket-based communication and media sharing.
 - Implemented secure authentication using JWT and bcrypt.
 - Integrated Cloudinary for media uploads and optimized real-time communication workflows.
 - Designed the backend to support concurrent users while improving messaging latency.
 
+### 🤖 Generative AI & LLM Engineering
+
+**Python • FastAPI • Hugging Face • QLoRA • RAG • LLM APIs**
+
+- Exploring LLM-powered application development and integration of AI capabilities into backend systems.
+- Working with Retrieval-Augmented Generation (RAG), vector embeddings, and structured AI responses.
+- Exploring parameter-efficient fine-tuning techniques such as LoRA and QLoRA for domain-specific models.
+- Building AI inference workflows and experimenting with deploying machine learning models as services.
+
+### 🔊 AI Speech & TTS Deployment
+
+**Python • Node.js • Azure Container Apps • PyTorch • Indic-Parler-TTS**
+
+- Working on deploying neural text-to-speech models using GPU-enabled cloud infrastructure.
+- Exploring integration of Python-based model inference with Node.js backend services.
+- Optimizing inference latency, GPU utilization, and concurrent request handling.
+- Experimenting with Indic-language speech generation and natural voice output.
+
+---
+
+## ☁️ Deployment & Infrastructure
+
+**Cloud Platforms**
+- Microsoft Azure
+- Azure Container Apps
+- Azure Static Web Apps
+- Azure Container Registry
+- Azure PostgreSQL
+
+**Containerization & CI/CD**
+- Docker & Kubernetes
+- GitHub Actions
+- Containerized Backend Deployment
+- Environment & Secret Management
+- Linux Server Administration
+
+**Deployment Experience**
+- Frontend deployment using Vercel and Azure Static Web Apps.
+- Backend deployment using Render and Azure Container Apps.
+- Containerized application architecture and cloud database integration.
+- Working with GPU-enabled infrastructure for AI model inference.
+
 ---
 
 ## 📫 Connect With Me
 
-\<p align="center">   \<b>Let's collaborate, build, or talk about technology 🚀\</b> \</p>
+<p align="center">
+  <b>Let's collaborate, build, and explore technology 🚀</b>
+</p>
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/palash-tinkhede-365a89277/](https://www.linkedin.com/in/palash-tinkhede-365a89277/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Palash%20Tinkhede-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Palash%20Tinkhede-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>   \</a>   \<a href="mailto\:palash.tinkhede8124\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>   \</a>   \<a href="[https://portfolio-eta-two-33.vercel.app/](https://portfolio-eta-two-33.vercel.app/)">     \<img src="[https://img.shields.io/badge/Portfolio-Visit%20Now-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20Now-FF5722?style=for-the-badge\&logo=google-chrome\&logoColor=white)"/>   \</a>   \<a href="[https://github.com/PalashTinkhede](https://github.com/PalashTinkhede)">     \<img src="[https://img.shields.io/badge/GitHub-Explore%20Repos-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Explore%20Repos-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a> \</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/palash-tinkhede-365a89277/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:palash.tinkhede8124@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://portfolio-eta-two-33.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/>
+  </a>
+  <a href="https://github.com/PalashTinkhede">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
 
-\<p align="center">   \<i>Open to opportunities in Backend Engineering, Software Development, Platform Engineering, and Applied AI.\</i> \</p>
+<p align="center">
+  <i>Open to opportunities in Backend Engineering, Cloud & Platform Engineering, Full-Stack Development, and Applied AI.</i>
+</p>
